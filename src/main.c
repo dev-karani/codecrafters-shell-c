@@ -9,7 +9,7 @@ int main(int argc, char *argv[]) {
   // TODO: Uncomment the code below to pass the first stage
   printf("$ ");
 
-  char cmd[20];
+  char cmd[100];
 
   // printf("Enter your name: \n");
   fgets(cmd, sizeof(cmd), stdin);
