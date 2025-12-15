@@ -1,5 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <string.h>
 
 int main(int argc, char *argv[]) {
   // Flush after every printf
@@ -8,5 +9,13 @@ int main(int argc, char *argv[]) {
   // TODO: Uncomment the code below to pass the first stage
   printf("$ ");
 
+  char cmd[20];
+
+  // printf("Enter your name: \n");
+  fgets(cmd, sizeof(cmd), stdin);
+
+  cmd[strcspn(cmd, "\n")] = '\0';
+
+  printf ("%s:Command not found\n", cmd);
   return 0;
 }
