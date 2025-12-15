@@ -16,6 +16,6 @@ int main(int argc, char *argv[]) {
 
   cmd[strcspn(cmd, "\n")] = '\0';
 
-  printf ("%s:Command not found\n", cmd);
+  printf ("%s: command not found\n", cmd);
   return 0;
 }
