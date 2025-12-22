@@ -13,6 +13,10 @@ int main(int argc, char *argv[]) {
 
   while(fgets(cmd, sizeof(cmd), stdin) != NULL){
       cmd[strcspn(cmd, "\n")] = '\0';
+
+      if (strcmp(cmd, "exit") == 0){
+        break;
+      }
       printf ("%s: command not found\n", cmd);
       printf("$ ");
 
